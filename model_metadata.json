@@ -1,0 +1,38 @@
+{
+  "selected_model": "L2",
+  "selection_metric": "F1-Score",
+  "tie_break_rule": "Accuracy, then preference L2 > Baseline > L1",
+  "features_in_order": [
+    "Age",
+    "Monthly_Income",
+    "Internet_Usage",
+    "Previous_Contacts",
+    "Contact_Duration",
+    "Engagement_Score"
+  ],
+  "target": "Subscription",
+  "random_state": 42,
+  "test_size": 0.2,
+  "stratified": true,
+  "scaler": "StandardScaler fitted on training data only",
+  "metrics": {
+    "Baseline": {
+      "Accuracy": 0.75,
+      "Precision": 0.642857,
+      "Recall": 0.473684,
+      "F1-Score": 0.545455
+    },
+    "L1": {
+      "Accuracy": 0.75,
+      "Precision": 0.642857,
+      "Recall": 0.473684,
+      "F1-Score": 0.545455
+    },
+    "L2": {
+      "Accuracy": 0.75,
+      "Precision": 0.642857,
+      "Recall": 0.473684,
+      "F1-Score": 0.545455
+    }
+  }
+}
